@@ -4,6 +4,12 @@ A modern, responsive developer portfolio built with **React and Vite** to showca
 
 The portfolio focuses on a clean dark-themed interface, smooth animations, responsive layouts, and an engaging user experience.
 
+<p align="center">
+  <a href="https://muk-port.vercel.app/" target="_blank">
+    <strong>🚀 View Live Portfolio</strong>
+  </a>
+</p>
+
 ## ✨ Features
 
 - 🎨 Modern dark-themed UI
